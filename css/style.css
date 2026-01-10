@@ -274,10 +274,14 @@ header {
 }
 
 #container2 #section {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 80px;
+   display: grid;
+  grid-template-columns: 520px 540px; /* 카드 / 설명 영역 */
+  column-gap: 80px;
+  align-items: start; /* 위쪽 기준 맞추기(피그마랑 같게) */
+}
+
+#container2 .card{
+  margin-top: 30px; /* ← 피그마처럼 카드가 아래로 내려앉는 핵심 */
 }
 
 
